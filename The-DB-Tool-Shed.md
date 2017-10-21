@@ -23,12 +23,7 @@ Use Cases:
    - Perform an update from the previous release on an existing application database.
    - Display any differences in metadata between the two databases.
 
-Access to these tools could be provided in many way ways, but this article uses a simple approach which assumes the user has access to a database query client like SQL Server Management Studio. The user then opens a new query window and pastes the query from a wiki page. Alternatively, the queries could be stored in sql files which the user could open and run. The user must also be granted read and execute permissions to the central DB Tool Shed database. Here is an example of the query 
-
-    EXEC 
-
-
-
+Access to these tools could be provided in many way ways, but this article uses a simple approach which assumes the user has access to a database query client like SQL Server Management Studio. The user then opens a new query window and pastes the query from a wiki page. Alternatively, the queries could be stored in sql files which the user could open and run. The user must also be granted read and execute permissions to the central DB Tool Shed database. Here is an example of the query [get table counts](https://github.com/testmonger/db_test_tools/wiki/exec_get_table_counts)
 
 
 The table below lists the current collection of tools in the DB Tool Shed.
