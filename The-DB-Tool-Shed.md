@@ -5,6 +5,7 @@ This project presents concepts and working examples of useful SQL for database a
 * Hide the complexity from the user and maintain the tools in a common place.
 * Keep a history of analyses in a common location.
 
+Some example use cases are listed here: 
 Use Cases:
 1. Get a count of the records in all the tables in the database under test.
    - Get the counts
@@ -22,7 +23,7 @@ Use Cases:
    - Perform an update from the previous release on an existing application database.
    - Display any differences in metadata between the two databases.
 
-Access to these tools could be provided in many way ways, but this article uses a simple approach which assumes the user has access to a database query client like SQL Server Management Studio. The user then opens a new query window and pastes the query from a wiki page. Alternatively, the queries could be stored in sql files which the user could open and run. The user must also be granted read and execute permissions to the central DB Tool Shed database. Here is an example of the query:
+Access to these tools could be provided in many way ways, but this article uses a simple approach which assumes the user has access to a database query client like SQL Server Management Studio. The user then opens a new query window and pastes the query from a wiki page. Alternatively, the queries could be stored in sql files which the user could open and run. The user must also be granted read and execute permissions to the central DB Tool Shed database. Here is an example of the query 
 
     EXEC 
 
