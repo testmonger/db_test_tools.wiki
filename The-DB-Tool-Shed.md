@@ -5,9 +5,9 @@ This project presents concepts and working examples of useful SQL for database a
 * Hide the complexity from the user and maintain the tools in a common place.
 * Keep a history of analyses in a common location.
 
-Some example use cases are listed here: 
+Some example use cases are listed here [Db Tool Shed use cases](https://github.com/testmonger/db_test_tools/wiki/Use-Cases)
 
-Access to these tools could be provided in many way ways, but this article uses a simple approach which assumes the user has access to a database query client like SQL Server Management Studio. The user then opens a new query window and pastes the query from a wiki page. Alternatively, the queries could be stored in sql files which the user could open and run. The user must also be granted read and execute permissions to the central DB Tool Shed database. Here is an example of the query [get table counts](https://github.com/testmonger/db_test_tools/wiki/exec_get_table_counts)
+Access to these tools could be provided in many way ways, but this article uses a simple approach which assumes the user has access to a database query client, like SQL Server Management Studio. The user must also be granted read and execute permissions to the central DB Tool Shed database. The user then opens a new query window and pastes the query from a wiki page. Alternatively, the queries could be stored in sql files which the user could open and run. Here is an example of the query [get table counts](https://github.com/testmonger/db_test_tools/wiki/exec_get_table_counts)
 
 
 The table below lists the current collection of tools in the DB Tool Shed.
